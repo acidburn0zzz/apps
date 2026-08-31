@@ -46,7 +46,7 @@
     "human-interval": "^0.1.6",
     "husky": "^0.14.3",
     "image-size": "^0.5.0",
-    "inquirer": "^2.0.0",
+    "inquirer": "^14.0.2",
     "is-hexcolor": "^1.0.0",
     "is-url": "^1.2.2",
     "jimp": "^0.3.5",
@@ -57,10 +57,10 @@
     "pick-a-good-color": "^1.1.1",
     "recursive-readdir-sync": "^1.0.6",
     "rimraf": "^2.6.1",
-    "sharp": "^0.20.8",
+    "sharp": "^0.35.0",
     "sinon": "^7.2.2",
     "slugg": "^1.1.0",
-    "standard": "^10.0.2",
+    "standard": "^17.1.2",
     "yamljs": "^0.2.8"
   },
   "engines": {
